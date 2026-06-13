@@ -1,9 +1,9 @@
 # Educational Performance Dashboard (Power BI Project)
 
 ![Test Scores](Test_Scores_Image.png)
-The file is fully self-contained.
+*Test Scores Dashboard Screenshot*
 
-[Download the ready to use file](Test_Scores_Report.pbix)
+[Download the ready to use file.](Test_Scores_Report.pbix)
 The file is fully self-contained.
 
 This report was created using Power BI for an education-focused client who wanted a clear view of student performance across districts, extracurricular activities, and states. Their goal was to understand how reading and math scores varied by location and activity, and to quickly compare current performance to the previous school year.
